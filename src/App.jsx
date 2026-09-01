@@ -74,7 +74,7 @@ function App() {
     hourlyRate: '30',
     clientName: '',
     clientEmail: '',
-    clientCompany: '',
+    clientCompany: import.meta.env.VITE_CLIENT_COMPANY || '',
     clientAddress: '',
     accountName: import.meta.env.VITE_ACCOUNT_NAME || '',
     accountEmail: import.meta.env.VITE_ACCOUNT_EMAIL || '',

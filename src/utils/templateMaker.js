@@ -81,7 +81,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B9').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C9').value = 11.54;
   worksheet.getCell('C9').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D9').value = {"formula":"(B9*C9)","result":34.62,"ref":"D9:D57","shareType":"shared"};
+  worksheet.getCell('D9').value = 34.62;
   worksheet.getCell('D9').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A10').value = "105-resize-and-apply";
   worksheet.getCell('A10').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -89,7 +89,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B10').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C10').value = 11.54;
   worksheet.getCell('C10').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D10').value = {"result":5.77,"sharedFormula":"D9"};
+  worksheet.getCell('D10').value = 5.77;
   worksheet.getCell('D10').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A11').value = "105-resize-background-dice-imagewebp-to-600px-and-apply-changes";
   worksheet.getCell('A11').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -97,7 +97,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B11').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C11').value = 11.54;
   worksheet.getCell('C11').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D11').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D11').value = 8.655;
   worksheet.getCell('D11').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A12').value = "109-update-the-markup-schemas-for-the-casino-review-pages";
   worksheet.getCell('A12').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -105,7 +105,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B12').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C12').value = 11.54;
   worksheet.getCell('C12').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D12').value = {"result":80.78,"sharedFormula":"D9"};
+  worksheet.getCell('D12').value = 80.78;
   worksheet.getCell('D12').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A13').value = "11-crc-table-3-best-casino-sites-in-argentina";
   worksheet.getCell('A13').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -113,7 +113,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B13').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C13').value = 11.54;
   worksheet.getCell('C13').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D13').value = {"result":34.62,"sharedFormula":"D9"};
+  worksheet.getCell('D13').value = 34.62;
   worksheet.getCell('D13').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A14').value = "110-update-the-markup-schemas-for-the-blog-pages";
   worksheet.getCell('A14').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -121,7 +121,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B14').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C14').value = 11.54;
   worksheet.getCell('C14').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D14').value = {"result":37.505,"sharedFormula":"D9"};
+  worksheet.getCell('D14').value = 37.505;
   worksheet.getCell('D14').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A15').value = "111-optimize-json-schema-placement";
   worksheet.getCell('A15').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -129,7 +129,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B15').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C15').value = 11.54;
   worksheet.getCell('C15').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D15').value = {"result":77.895,"sharedFormula":"D9"};
+  worksheet.getCell('D15').value = 77.895;
   worksheet.getCell('D15').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A16').value = "112-show-more-less-button-for-providers";
   worksheet.getCell('A16').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -137,7 +137,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B16').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C16').value = 11.54;
   worksheet.getCell('C16').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D16').value = {"result":17.31,"sharedFormula":"D9"};
+  worksheet.getCell('D16').value = 17.31;
   worksheet.getCell('D16').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A17').value = "113-add-dedicated-faq-schema-plain-text-field";
   worksheet.getCell('A17').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -145,7 +145,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B17').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C17').value = 11.54;
   worksheet.getCell('C17').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D17').value = {"result":112.515,"sharedFormula":"D9"};
+  worksheet.getCell('D17').value = 112.515;
   worksheet.getCell('D17').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A18').value = "115-replace-h2-and-h3-tags-with-span-or-p";
   worksheet.getCell('A18').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -153,7 +153,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B18').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C18').value = 11.54;
   worksheet.getCell('C18').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D18').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D18').value = 8.655;
   worksheet.getCell('D18').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A19').value = "116-replace-the-logo";
   worksheet.getCell('A19').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -161,7 +161,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B19').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C19').value = 11.54;
   worksheet.getCell('C19').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D19').value = {"result":25.965,"sharedFormula":"D9"};
+  worksheet.getCell('D19').value = 25.965;
   worksheet.getCell('D19').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A20').value = "14-responsible-gambling-block-should-be-created-for-every-page-below-the-faqs-section";
   worksheet.getCell('A20').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -169,7 +169,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B20').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C20').value = 11.54;
   worksheet.getCell('C20').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D20').value = {"result":40.39,"sharedFormula":"D9"};
+  worksheet.getCell('D20').value = 40.39;
   worksheet.getCell('D20').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A21').value = "16-template-bonuses-nav-cards-block";
   worksheet.getCell('A21').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -177,7 +177,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B21').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C21').value = 11.54;
   worksheet.getCell('C21').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D21').value = {"result":25.965,"sharedFormula":"D9"};
+  worksheet.getCell('D21').value = 25.965;
   worksheet.getCell('D21').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A22').value = "17-template-bonuses-how-we-rate-and-review-offers";
   worksheet.getCell('A22').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -185,7 +185,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B22').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C22').value = 11.54;
   worksheet.getCell('C22').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D22').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D22').value = 8.655;
   worksheet.getCell('D22').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A23').value = "19-template-bonuses-types-of-casino-bonus-offers-explained";
   worksheet.getCell('A23').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -193,7 +193,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B23').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C23').value = 11.54;
   worksheet.getCell('C23').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D23').value = {"result":37.505,"sharedFormula":"D9"};
+  worksheet.getCell('D23').value = 37.505;
   worksheet.getCell('D23').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A24').value = "21-template-bonuses-expert-tips-choosing-the-best-offers";
   worksheet.getCell('A24').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -201,7 +201,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B24').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C24').value = 11.54;
   worksheet.getCell('C24').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D24').value = {"result":20.195,"sharedFormula":"D9"};
+  worksheet.getCell('D24').value = 20.195;
   worksheet.getCell('D24').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A25').value = "24-template-games-what-are-the-best-casino-games-to-play";
   worksheet.getCell('A25').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -209,7 +209,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B25').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C25').value = 11.54;
   worksheet.getCell('C25').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D25').value = {"result":11.54,"sharedFormula":"D9"};
+  worksheet.getCell('D25').value = 11.54;
   worksheet.getCell('D25').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A26').value = "26-template-games-overview-of-the-most-popular-casino-games";
   worksheet.getCell('A26').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -217,7 +217,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B26').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C26').value = 11.54;
   worksheet.getCell('C26').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D26').value = {"result":11.54,"sharedFormula":"D9"};
+  worksheet.getCell('D26').value = 11.54;
   worksheet.getCell('D26').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A27').value = "27-games-template-how-to-choose-the-right-casino-games";
   worksheet.getCell('A27').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -225,7 +225,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B27').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C27').value = 11.54;
   worksheet.getCell('C27').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D27').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D27').value = 8.655;
   worksheet.getCell('D27').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A28').value = "28-games-template-understanding-the-risks";
   worksheet.getCell('A28').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -233,7 +233,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B28').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C28').value = 11.54;
   worksheet.getCell('C28').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D28').value = {"result":11.54,"sharedFormula":"D9"};
+  worksheet.getCell('D28').value = 11.54;
   worksheet.getCell('D28').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A29').value = "31-sport-betting-new-to-sports-betting";
   worksheet.getCell('A29').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -241,7 +241,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B29').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C29').value = 11.54;
   worksheet.getCell('C29').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D29').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D29').value = 8.655;
   worksheet.getCell('D29').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A30').value = "33-sport-betting-sports-betting-bonuses-explained";
   worksheet.getCell('A30').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -249,7 +249,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B30').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C30').value = 11.54;
   worksheet.getCell('C30').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D30').value = {"result":14.425,"sharedFormula":"D9"};
+  worksheet.getCell('D30').value = 14.425;
   worksheet.getCell('D30').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A31').value = "35-sport-betting-responsible-sports-betting";
   worksheet.getCell('A31').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -257,7 +257,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B31').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C31').value = 11.54;
   worksheet.getCell('C31').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D31').value = {"result":11.54,"sharedFormula":"D9"};
+  worksheet.getCell('D31').value = 11.54;
   worksheet.getCell('D31').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A32').value = "38-casino-review-awarded-badges-for-aquawin-casino";
   worksheet.getCell('A32').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -265,7 +265,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B32').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C32').value = 11.54;
   worksheet.getCell('C32').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D32').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D32').value = 8.655;
   worksheet.getCell('D32').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A33').value = "4-faqs-section";
   worksheet.getCell('A33').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -273,7 +273,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B33').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C33').value = 11.54;
   worksheet.getCell('C33').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D33').value = {"result":69.24,"sharedFormula":"D9"};
+  worksheet.getCell('D33').value = 69.24;
   worksheet.getCell('D33').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A34').value = "41-casino-review-games-and-developers";
   worksheet.getCell('A34').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -281,7 +281,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B34').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C34').value = 11.54;
   worksheet.getCell('C34').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D34').value = {"result":23.08,"sharedFormula":"D9"};
+  worksheet.getCell('D34').value = 23.08;
   worksheet.getCell('D34').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A35').value = "48-soccer-betting-guide-how-betting-flor-works";
   worksheet.getCell('A35').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -289,7 +289,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B35').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C35').value = 11.54;
   worksheet.getCell('C35').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D35').value = {"result":11.54,"sharedFormula":"D9"};
+  worksheet.getCell('D35').value = 11.54;
   worksheet.getCell('D35').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A36').value = "51-soccer-betting-guide-responsible-soccer-betting";
   worksheet.getCell('A36').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -297,7 +297,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B36').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C36').value = 11.54;
   worksheet.getCell('C36').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D36').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D36').value = 8.655;
   worksheet.getCell('D36').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A37').value = "53-about-us-our-mission-our-vission";
   worksheet.getCell('A37').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -305,7 +305,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B37').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C37').value = 11.54;
   worksheet.getCell('C37').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D37').value = {"result":20.195,"sharedFormula":"D9"};
+  worksheet.getCell('D37').value = 20.195;
   worksheet.getCell('D37').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A38').value = "64-gambling-guide-for-local-and-offshore-casinos";
   worksheet.getCell('A38').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -313,7 +313,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B38').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C38').value = 11.54;
   worksheet.getCell('C38').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D38').value = {"result":25.965,"sharedFormula":"D9"};
+  worksheet.getCell('D38').value = 25.965;
   worksheet.getCell('D38').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A39').value = "65-key-takeaways-block";
   worksheet.getCell('A39').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -321,7 +321,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B39').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C39').value = 11.54;
   worksheet.getCell('C39').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D39').value = {"result":17.31,"sharedFormula":"D9"};
+  worksheet.getCell('D39').value = 17.31;
   worksheet.getCell('D39').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A40').value = "66-about-us-what-we-do";
   worksheet.getCell('A40').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -329,7 +329,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B40').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C40').value = 11.54;
   worksheet.getCell('C40').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D40').value = {"result":14.425,"sharedFormula":"D9"};
+  worksheet.getCell('D40').value = 14.425;
   worksheet.getCell('D40').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A41').value = "68-about-us-our-commitment";
   worksheet.getCell('A41').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -337,7 +337,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B41').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C41').value = 11.54;
   worksheet.getCell('C41').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D41').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D41').value = 8.655;
   worksheet.getCell('D41').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A42').value = "7-trusted-payment-methods-block";
   worksheet.getCell('A42').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -345,7 +345,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B42').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C42').value = 11.54;
   worksheet.getCell('C42').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D42').value = {"result":34.62,"sharedFormula":"D9"};
+  worksheet.getCell('D42').value = 34.62;
   worksheet.getCell('D42').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A43').value = "9-create-crc-table-2-casino-of-the-month";
   worksheet.getCell('A43').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -353,7 +353,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B43').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C43').value = 11.54;
   worksheet.getCell('C43').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D43').value = {"result":54.815,"sharedFormula":"D9"};
+  worksheet.getCell('D43').value = 54.815;
   worksheet.getCell('D43').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A44').value = "91-the-buttons-displayed-in-the-hero-section-do-not-have-equal-spacing-between-them";
   worksheet.getCell('A44').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -361,7 +361,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B44').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C44').value = 11.54;
   worksheet.getCell('C44').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D44').value = {"result":37.505,"sharedFormula":"D9"};
+  worksheet.getCell('D44').value = 37.505;
   worksheet.getCell('D44').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A45').value = "92-make-the-images-responsive";
   worksheet.getCell('A45').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -369,7 +369,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B45').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C45').value = 11.54;
   worksheet.getCell('C45').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D45').value = {"result":34.62,"sharedFormula":"D9"};
+  worksheet.getCell('D45').value = 34.62;
   worksheet.getCell('D45').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A46').value = "97-breadcrumbs-written-by-updated-by-for-casino-review-pages";
   worksheet.getCell('A46').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -377,7 +377,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B46').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C46').value = 11.54;
   worksheet.getCell('C46').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D46').value = {"result":34.62,"sharedFormula":"D9"};
+  worksheet.getCell('D46').value = 34.62;
   worksheet.getCell('D46').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A47').value = "99-change-the-table-style";
   worksheet.getCell('A47').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -385,7 +385,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B47').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C47').value = 11.54;
   worksheet.getCell('C47').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D47').value = {"result":23.08,"sharedFormula":"D9"};
+  worksheet.getCell('D47').value = 23.08;
   worksheet.getCell('D47').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A48').value = "Css Seperation for aussie";
   worksheet.getCell('A48').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -393,7 +393,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B48').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C48').value = 11.54;
   worksheet.getCell('C48').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D48').value = {"result":17.31,"sharedFormula":"D9"};
+  worksheet.getCell('D48').value = 17.31;
   worksheet.getCell('D48').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A49').value = "JA-5-footer-section";
   worksheet.getCell('A49').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -401,7 +401,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B49').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C49').value = 11.54;
   worksheet.getCell('C49').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D49').value = {"result":14.425,"sharedFormula":"D9"};
+  worksheet.getCell('D49').value = 14.425;
   worksheet.getCell('D49').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A50').value = "Local Setup prep for juegoargentina";
   worksheet.getCell('A50').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -409,7 +409,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B50').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C50').value = 11.54;
   worksheet.getCell('C50').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D50').value = {"result":20.195,"sharedFormula":"D9"};
+  worksheet.getCell('D50').value = 20.195;
   worksheet.getCell('D50').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A51').value = "Make PR requests for all tasks done today";
   worksheet.getCell('A51').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -417,7 +417,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B51').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C51').value = 11.54;
   worksheet.getCell('C51').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D51').value = {"result":8.655,"sharedFormula":"D9"};
+  worksheet.getCell('D51').value = 8.655;
   worksheet.getCell('D51').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A52').value = "PR Reviews 31- 37";
   worksheet.getCell('A52').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -425,7 +425,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B52').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C52').value = 11.54;
   worksheet.getCell('C52').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D52').value = {"result":14.425,"sharedFormula":"D9"};
+  worksheet.getCell('D52').value = 14.425;
   worksheet.getCell('D52').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A53').value = "PR Reviews 31- 39";
   worksheet.getCell('A53').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -433,7 +433,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B53').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C53').value = 11.54;
   worksheet.getCell('C53').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D53').value = {"result":14.425,"sharedFormula":"D9"};
+  worksheet.getCell('D53').value = 14.425;
   worksheet.getCell('D53').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A54').value = "PR Reviews 37 - 39";
   worksheet.getCell('A54').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -441,7 +441,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B54').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C54').value = 11.54;
   worksheet.getCell('C54').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D54').value = {"result":2.885,"sharedFormula":"D9"};
+  worksheet.getCell('D54').value = 2.885;
   worksheet.getCell('D54').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A55').value = "PR reviews";
   worksheet.getCell('A55').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -449,7 +449,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B55').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C55').value = 11.54;
   worksheet.getCell('C55').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D55').value = {"result":210.605,"sharedFormula":"D9"};
+  worksheet.getCell('D55').value = 210.605;
   worksheet.getCell('D55').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A56').value = "add two links to the redirecting list";
   worksheet.getCell('A56').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -457,7 +457,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B56').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C56').value = 11.54;
   worksheet.getCell('C56').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D56').value = {"result":2.885,"sharedFormula":"D9"};
+  worksheet.getCell('D56').value = 2.885;
   worksheet.getCell('D56').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A57').value = "css-issues-resolution-for-aussie-casinos-after-release";
   worksheet.getCell('A57').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
@@ -465,7 +465,7 @@ export function createTemplateWorkbook() {
   worksheet.getCell('B57').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
   worksheet.getCell('C57').value = 11.54;
   worksheet.getCell('C57').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"},"alignment":{"readingOrder":"ltr"}};
-  worksheet.getCell('D57').value = {"result":20.195,"sharedFormula":"D9"};
+  worksheet.getCell('D57').value = 20.195;
   worksheet.getCell('D57').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
   worksheet.getCell('A58').value = null;
   worksheet.getCell('A58').style = {"font":{"color":{"theme":1},"name":"Raleway"},"border":{},"fill":{"type":"pattern","pattern":"none"}};
