@@ -1,6 +1,29 @@
 import Papa from 'papaparse';
 import { createTemplateWorkbook } from './templateMaker';
 
+export const parseHours = (task) => {
+  const raw =
+    task['Duration (decimal)'] ??
+    task['Time (decimal)'] ??
+    task.Hours ??
+    task['Duration (h)'] ??
+    task['Time (h)'];
+
+  if (raw === undefined || raw === null || raw === '') return 0;
+  const str = String(raw).trim();
+  if (str.includes(':')) {
+    const parts = str.split(':').map(Number);
+    if (parts.length === 3 && parts.every((n) => !Number.isNaN(n))) {
+      return parts[0] + parts[1] / 60 + parts[2] / 3600;
+    }
+    if (parts.length === 2 && parts.every((n) => !Number.isNaN(n))) {
+      return parts[0] + parts[1] / 60;
+    }
+  }
+  const num = parseFloat(str);
+  return Number.isNaN(num) ? 0 : num;
+};
+
 /**
  * Generates an Excel invoice from a CSV file of time entries and triggers a download.
  *
@@ -140,12 +163,21 @@ export const generateInvoice = async (csvFile, config) => {
           addAccountDetail('Address 1', config.accountAddress1);
           addAccountDetail('Address 2', config.accountAddress2);
 
+          // Clear any leftover template rows after the last account detail
+          worksheet.eachRow((row, rowNumber) => {
+            if (rowNumber >= accountRow) {
+              row.eachCell((cell) => {
+                cell.value = null;
+              });
+            }
+          });
+
           let totalHours = 0;
           let currentRow = startRow;
 
           tasks.forEach((task) => {
             const description = task.Description || task.Task || task.Name || '';
-            const hoursDecimal = parseFloat(task['Time (decimal)'] || task.Hours || task['Time (h)'] || 0);
+            const hoursDecimal = parseHours(task);
             const rate = parseFloat(config.hourlyRate) || 11.54;
             const total = Number((hoursDecimal * rate).toFixed(2));
 
@@ -163,6 +195,14 @@ export const generateInvoice = async (csvFile, config) => {
 
           worksheet.getCell(`B${grandTotalRow}`).value = totalHours;
           worksheet.getCell(`D${grandTotalRow}`).value = grandTotal;
+
+          worksheet.eachRow((row) => {
+            row.eachCell((cell) => {
+              if (cell.model && cell.model.sharedFormula) {
+                delete cell.model.sharedFormula;
+              }
+            });
+          });
 
           const buffer = await workbook.xlsx.writeBuffer();
           const blob = new Blob([buffer], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });

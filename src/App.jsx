@@ -12,7 +12,7 @@ import {
   Building,
   Settings
 } from 'lucide-react';
-import { generateInvoice } from './utils/invoiceGenerator';
+import { generateInvoice, parseHours } from './utils/invoiceGenerator';
 
 /**
  * Accordion Component for grouping form sections
@@ -126,7 +126,7 @@ function App() {
   };
 
   const rate = parseFloat(config.hourlyRate) || 11.54;
-  const totalHours = tasks.reduce((sum, task) => sum + parseFloat(task['Time (decimal)'] || task.Hours || task['Time (h)'] || 0), 0);
+  const totalHours = tasks.reduce((sum, task) => sum + parseHours(task), 0);
   const grandTotal = totalHours * rate;
 
   const renderAddressLines = (address) => {
@@ -291,7 +291,7 @@ function App() {
                     {tasks.length > 0 ? (
                       tasks.map((task, idx) => {
                         const description = task.Description || task.Task || task.Name || '';
-                        const hours = parseFloat(task['Time (decimal)'] || task.Hours || task['Time (h)'] || 0);
+                        const hours = parseHours(task);
                         const total = hours * rate;
                         return (
                           <tr key={idx} className="border-b border-slate-100">
